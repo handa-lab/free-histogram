@@ -1,6 +1,6 @@
 # free-histogram ヒストグラム自動生成（無料公開）
 
-**status:** 運用中（GitHub 公開予定）  
+**status:** 運用中（GitHub 公開済み: https://github.com/handa-lab/free-histogram）  
 **HandaLab 無料リポジトリ:** handa-lab/free-histogram  
 **集客目的:** A2 / QCSevenTools の先行集客  
 **stack:** Python 3.10+ / pandas / matplotlib  
